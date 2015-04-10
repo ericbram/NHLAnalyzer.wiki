@@ -9,112 +9,112 @@ The second part is the analysis.  This takes the input file from the scraper and
 Oh.. you wanted my results!?  Well, turns out the Penguins aren't as bad as I thought at winning 3-goal-lead games, haha:
 
 ### For +3 goal leads (at any point in the game)
-`Season:  2007 - 2008`
-`Final Differential of -1:  1`
-`Final Differential of 0:  1`
-`Final Differential of 2:  4`
-`Final Differential of 3:  6`
-`Final Differential of 4:  2`
-`Final Differential of 5:  2`
-`Final Differential of 6:  2`
-`Season:  2008 - 2009`
-`Final Differential of -2:  1`
-`Final Differential of -1:  1`
-`Final Differential of 0:  1`
-`Final Differential of 1:  1`
-`Final Differential of 2:  3`
-`Final Differential of 3:  12`
-`Final Differential of 4:  2`
-`Final Differential of 5:  2`
-`Final Differential of 7:  1`
-`Season:  2009 - 2010`
-`Final Differential of -1:  2`
-`Final Differential of 1:  2`
-`Final Differential of 2:  2`
-`Final Differential of 3:  11`
-`Final Differential of 4:  2`
-`Final Differential of 5:  3`
-`Final Differential of 6:  1`
-`Season:  2010 - 2011`
-`Final Differential of 0:  1`
-`Final Differential of 1:  1`
-`Final Differential of 2:  2`
-`Final Differential of 3:  11`
-`Final Differential of 4:  4`
-`Final Differential of 5:  2`
-`Final Differential of 7:  1`
-`Season:  2011 - 2012`
-`Final Differential of 1:  1`
-`Final Differential of 2:  7`
-`Final Differential of 3:  15`
-`Final Differential of 4:  3`
-`Final Differential of 5:  2`
-`Final Differential of 7:  1`
-`Season:  2012 - 2013`
-`Final Differential of 2:  3`
-`Final Differential of 3:  6`
-`Final Differential of 4:  2`
-`Final Differential of 5:  2`
-`Season:  2013 - 2014`
-`Final Differential of 1:  2`
-`Final Differential of 2:  2`
-`Final Differential of 3:  13`
-`Final Differential of 4:  6`
-`Season:  2014 - 2015`
-`Final Differential of -1:  1`
-`Final Differential of 0:  1`
-`Final Differential of 2:  5`
-`Final Differential of 3:  7`
-`Final Differential of 4:  3`
-`Final Differential of 5:  4`
-
+	Season:  2007 - 2008
+	Final Differential of -1:  1
+	Final Differential of 0:  1
+	Final Differential of 2:  4
+	Final Differential of 3:  6
+	Final Differential of 4:  2
+	Final Differential of 5:  2
+	Final Differential of 6:  2
+	Season:  2008 - 2009
+	Final Differential of -2:  1
+	Final Differential of -1:  1
+	Final Differential of 0:  1
+	Final Differential of 1:  1
+	Final Differential of 2:  3
+	Final Differential of 3:  12
+	Final Differential of 4:  2
+	Final Differential of 5:  2
+	Final Differential of 7:  1
+	Season:  2009 - 2010
+	Final Differential of -1:  2
+	Final Differential of 1:  2
+	Final Differential of 2:  2
+	Final Differential of 3:  11
+	Final Differential of 4:  2
+	Final Differential of 5:  3
+	Final Differential of 6:  1
+	Season:  2010 - 2011
+	Final Differential of 0:  1
+	Final Differential of 1:  1
+	Final Differential of 2:  2
+	Final Differential of 3:  11
+	Final Differential of 4:  4
+	Final Differential of 5:  2
+	Final Differential of 7:  1
+	Season:  2011 - 2012
+	Final Differential of 1:  1
+	Final Differential of 2:  7
+	Final Differential of 3:  15
+	Final Differential of 4:  3
+	Final Differential of 5:  2
+	Final Differential of 7:  1
+	Season:  2012 - 2013
+	Final Differential of 2:  3
+	Final Differential of 3:  6
+	Final Differential of 4:  2
+	Final Differential of 5:  2
+	Season:  2013 - 2014
+	Final Differential of 1:  2
+	Final Differential of 2:  2
+	Final Differential of 3:  13
+	Final Differential of 4:  6
+	Season:  2014 - 2015
+	Final Differential of -1:  1
+	Final Differential of 0:  1
+	Final Differential of 2:  5
+	Final Differential of 3:  7
+	Final Differential of 4:  3
+	Final Differential of 5:  4
 
 ### For 3 goal deficits (at any point in the game)
-`Season:  2007 - 2008`
-`Final Differential of -6:  1`
-`Final Differential of -4:  2`
-`Final Differential of -3:  9`
-`Final Differential of -2:  2`
-`Final Differential of 0:  1`
-`Season:  2008 - 2009`
-`Final Differential of -5:  1`
-`Final Differential of -4:  3`
-`Final Differential of -3:  7`
-`Final Differential of -2:  1`
-`Final Differential of 0:  1`
-`Final Differential of 1:  2`
-`Final Differential of 2:  1`
-`Season:  2009 - 2010`
-`Final Differential of -5:  1`
-`Final Differential of -4:  4`
-`Final Differential of -3:  10`
-`Final Differential of -2:  1`
-`Final Differential of -1:  1`
-`Season:  2010 - 2011`
-`Final Differential of -6:  1`
-`Final Differential of -4:  1`
-`Final Differential of -3:  9`
-`Final Differential of -2:  2`
-`Final Differential of -1:  1`
-`Season:  2011 - 2012`
-`Final Differential of -4:  3`
-`Final Differential of -3:  3`
-`Final Differential of -2:  6`
-`Final Differential of -1:  2`
-`Final Differential of 0:  1`
-`Season:  2012 - 2013`
-`Final Differential of -5:  1`
-`Final Differential of -3:  4`
-`Final Differential of -2:  2`
-`Final Differential of 1:  1`
-`Season:  2013 - 2014`
-`Final Differential of -5:  1`
-`Final Differential of -4:  5`
-`Final Differential of -3:  5`
-`Final Differential of -1:  2`
-`Final Differential of 0:  1`
-`Season:  2014 - 2015`
-`Final Differential of -5:  2`
-`Final Differential of -4:  3`
-`Final Differential of -3:  9`
-`Final Differential of -1:  1`
+
+	Season:  2007 - 2008
+	Final Differential of -6:  1
+	Final Differential of -4:  2
+	Final Differential of -3:  9
+	Final Differential of -2:  2
+	Final Differential of 0:  1
+	Season:  2008 - 2009
+	Final Differential of -5:  1
+	Final Differential of -4:  3
+	Final Differential of -3:  7
+	Final Differential of -2:  1
+	Final Differential of 0:  1
+	Final Differential of 1:  2
+	Final Differential of 2:  1
+	Season:  2009 - 2010
+	Final Differential of -5:  1
+	Final Differential of -4:  4
+	Final Differential of -3:  10
+	Final Differential of -2:  1
+	Final Differential of -1:  1
+	Season:  2010 - 2011
+	Final Differential of -6:  1
+	Final Differential of -4:  1
+	Final Differential of -3:  9
+	Final Differential of -2:  2
+	Final Differential of -1:  1
+	Season:  2011 - 2012
+	Final Differential of -4:  3
+	Final Differential of -3:  3
+	Final Differential of -2:  6
+	Final Differential of -1:  2
+	Final Differential of 0:  1
+	Season:  2012 - 2013
+	Final Differential of -5:  1
+	Final Differential of -3:  4
+	Final Differential of -2:  2
+	Final Differential of 1:  1
+	Season:  2013 - 2014
+	Final Differential of -5:  1
+	Final Differential of -4:  5
+	Final Differential of -3:  5
+	Final Differential of -1:  2
+	Final Differential of 0:  1
+	Season:  2014 - 2015
+	Final Differential of -5:  2
+	Final Differential of -4:  3
+	Final Differential of -3:  9
+	Final Differential of -1:  1

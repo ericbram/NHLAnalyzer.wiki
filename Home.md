@@ -8,7 +8,7 @@ The second part is the analysis.  This takes the input file from the scraper and
 
 Oh.. you wanted my results!?  Well, turns out the Penguins aren't as bad as I thought at winning 3-goal-lead games, haha:
 
-# For +3 goal leads (at any point in the game)
+### For +3 goal leads (at any point in the game)
 Season:  2007 - 2008
 Final Differential of -1:  1
 Final Differential of 0:  1
@@ -69,7 +69,7 @@ Final Differential of 4:  3
 Final Differential of 5:  4
 
 
-# For 3 goal deficits (at any point in the game)
+### For 3 goal deficits (at any point in the game)
 Season:  2007 - 2008
 Final Differential of -6:  1
 Final Differential of -4:  2
